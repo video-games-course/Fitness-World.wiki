@@ -112,3 +112,5 @@ game fitness, game sport, game fitness sport ,fitness sport : המילים של 
 [homeworkout](https://play.google.com/store/apps/details?id=homeworkout.homeworkouts.noequipment)
 לסיכום, יש אפליקציות שעושות דברים דומים חלקית למשחק המוצע, אבל לא מצאתי עדיין
 משחק בהגדרה שמעביר את כלל החומרים והערך המוסף של world Fitness. 
+
+![avatar](https://github.com/video-games-course/Fitness-World/assets/74672386/a10c605a-f5c3-41b3-aaf4-87cdcf8109ac)
